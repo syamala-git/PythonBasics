@@ -7,7 +7,7 @@ file.close()
 print("------Print the no of chars---------------")
 # print line by line using readline method
 file = open('test.txt')
-print(file.read(6))
+print(file.read(8))
 file.close()
 
 print("------Print lines---------------")

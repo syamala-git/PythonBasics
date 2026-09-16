@@ -1,5 +1,6 @@
 # INDENTATION fails the code. use CTRL + ALT + L to adjust indentation
-'''print("Hello")
+'''
+print("Hello")
 # comment it out -with hash
 a = 3
 print(a)
@@ -16,11 +17,11 @@ a, b, c = 5, 6.6, "string"
 
 print("{} {}".format("Value is", b))
 
-print("first" + "second")
+print("first " + "second")
 print(type(a))
 print(type(b))
 print(type(a + b))
-
+'''
 # Data type LIST
 values = [1, 2, 4.5, "syam", 6.77]
 
@@ -28,7 +29,7 @@ print(values[0])  # 1
 # Add new value at an index
 values.insert(3, "kov")
 print(values)
-
+'''
 # Add value at end
 values.append("end")
 values.append("end1")
@@ -50,7 +51,7 @@ print(values)
 hvalues = (23, 45.6, "tuple", "try")
 #hvalues[0] = 25
 print(hvalues)
-'''
+
 
 # DICTIONARY data type - KEY:VALUE pair
 dic = {"abc": 2, 3: "dcb", "dh": "sd"}
@@ -63,3 +64,4 @@ dict["first"] = "syam"
 dic["last"] = "kov"
 dict["int"] = "Read"
 print(dict)
+'''

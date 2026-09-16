@@ -3,7 +3,7 @@ Demonstration of Python control flow: if-else, for loops, while loops, break, an
 """
 # ===== IF-ELSE EXAMPLE =====
 greet = "Good Morning"
-if greet == "Good Morning":
+if greet == "Morning":
     print(greet)
 else:
     print("Value does not match")

@@ -68,7 +68,7 @@ print("\n")
 
 # Exercise 9
 print("-----Exercise 9 -Customized Greeting based on time of day-----")
-user = 16
+user = 10
 if 5 <= user <= 11:
     print("Good Morning")
 elif 12 <= user <= 17:
@@ -79,5 +79,16 @@ else:
     print("Good Night")
 
 print("Greeting code has completed.")
+print("\n")
+user = 15
+if 5 <= user <= 11:
+    print("Good Morning")
+elif 12 <= user <= 17:
+    print("Good Afternoon")
+elif 18 <= user <= 21:
+    print("Good Evening")
+else:
+    print("Good Night")
 
+print("Greeting code has completed.")
 

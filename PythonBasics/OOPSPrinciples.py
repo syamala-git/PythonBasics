@@ -13,7 +13,7 @@ class Calc:
 
     def Addition(self):
         return self.firstnum + self.secondnum + Calc.num
-
-obj = Calc(2, 3)  # syntax to create objects
-obj.getData()
-print(obj.Addition())
+if __name__ == "__main__":
+    obj = Calc(2, 3)  # syntax to create objects
+    obj.getData()
+    print(obj.Addition())
